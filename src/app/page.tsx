@@ -106,7 +106,7 @@ export default function HomePage() {
 
           <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
             Every year, millions of unexpired tablet strips are discarded while charitable clinics and
-            underprivileged families face critical shortages. <strong>PharmaRelief</strong> safely bridges
+            underprivileged families face critical shortages. <strong>CarePill</strong> safely bridges
             the gap through registered pharmacist audits and priority redistribution.
           </p>
 
@@ -203,7 +203,7 @@ export default function HomePage() {
             Safe Redistribution Workflow
           </span>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
-            How The Near-Expiry Rescue Cycle Works
+            How The CarePill Rescue Cycle Works
           </h2>
           <p className="text-xs sm:text-sm text-slate-600 mt-2">
             A safe, transparent, and regulated 3-step loop protecting both donors and recipients.

@@ -44,7 +44,7 @@ export const Navbar: React.FC = () => {
             </div>
             <div>
               <span className="text-xl font-extrabold tracking-tight text-slate-900 group-hover:text-emerald-700 transition-colors">
-                Pharma<span className="text-emerald-600">Relief</span>
+                Care<span className="text-emerald-600">Pill</span>
               </span>
               <span className="hidden sm:block text-[10px] font-semibold text-slate-500 tracking-wider uppercase -mt-1">
                 Near-Expiry Tablet Network

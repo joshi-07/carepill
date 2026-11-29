@@ -1,4 +1,4 @@
-# Claude Prompt: Generate a Complete Presentation (PPT) for PharmaRelief
+# Claude Prompt: Generate a Complete Presentation (PPT) for CarePill
 
 You can copy and paste the entire prompt below directly into **Claude** (Claude 3.5 Sonnet / Claude 3 Opus / Claude 3.7 Sonnet) to generate a complete slide-by-slide presentation deck (content, slide notes, layout instructions, and optional `python-pptx` code).
 
@@ -7,11 +7,11 @@ You can copy and paste the entire prompt below directly into **Claude** (Claude 
 ```text
 You are an expert pitch deck designer, healthcare technologist, and presentation strategist.
 
-I need you to generate a comprehensive, professional 10-slide PowerPoint presentation (content, slide layout specifications, speaker notes, and an executable python-pptx script) for a full-stack platform called "PharmaRelief: Smart Near-Expiry Tablet & Medicine Redistribution Network".
+I need you to generate a comprehensive, professional 10-slide PowerPoint presentation (content, slide layout specifications, speaker notes, and an executable python-pptx script) for a full-stack platform called "CarePill: Smart Near-Expiry Tablet & Medicine Redistribution Network".
 
 ### Background & Context:
 - Problem: Billions in valid, unexpired medicines are thrown into landfills or waste bins annually by households and clinics simply because they are 1-6 months away from expiration. At the same time, charitable dispensaries, rural clinics, and old-age care homes face life-threatening medicine shortages.
-- Solution: PharmaRelief is a full-stack digital platform that tracks tablets nearing expiration, calculates real-time urgency (Critical <30d, High 30-60d, Moderate 60-120d), routes batches through licensed pharmacist quality audits, and matches them to verified NGOs and free clinics for priority dispatch.
+- Solution: CarePill is a full-stack digital platform that tracks tablets nearing expiration, calculates real-time urgency (Critical <30d, High 30-60d, Moderate 60-120d), routes batches through licensed pharmacist quality audits, and matches them to verified NGOs and free clinics for priority dispatch.
 - Tech Stack: Next.js 15 App Router, TypeScript, Tailwind CSS, Lucide Icons, Serverless Architecture deployed on Vercel.
 
 ### What to Provide:
@@ -22,9 +22,9 @@ For each of the 10 slides, provide:
 4. Comprehensive Speaker Notes (script for a 60-90 second spoken presentation of that slide)
 
 ### Slide Breakdown:
-- Slide 1: Title Slide — "PharmaRelief: Ending Pharmaceutical Waste Through Smart Near-Expiry Medicine Redistribution"
+- Slide 1: Title Slide — "CarePill: Ending Pharmaceutical Waste Through Smart Near-Expiry Medicine Redistribution"
 - Slide 2: The Dual Crisis — The Paradox of Medicine Waste vs. Healthcare Shortages (statistics on medicine dumping & affordability gaps)
-- Slide 3: The PharmaRelief Solution — An Urgency-Aware Redistribution Network
+- Slide 3: The CarePill Solution — An Urgency-Aware Redistribution Network
 - Slide 4: Key Platform Features & Workflows — Donor Listing, Recipient Marketplace & Critical Rescue Radar (<45 Days)
 - Slide 5: Pharmacological Safety & Quality Assurance — WHO Guidelines, Sealed Blister Verification, and Barred Substances
 - Slide 6: Architecture & Technology Stack — Next.js 15 App Router, Serverless Edge API, Reactive Store, Vercel Deployment

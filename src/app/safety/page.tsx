@@ -26,7 +26,7 @@ export default function SafetyPage() {
           Medicine Safety & Redistribution Protocols
         </h1>
         <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-          PharmaRelief operates under strict pharmaceutical ethics, modeled after WHO Guidelines for
+          CarePill operates under strict pharmaceutical ethics, modeled after WHO Guidelines for
           Medicine Donations and National Pharmacy Regulations.
         </p>
       </div>
@@ -160,7 +160,7 @@ export default function SafetyPage() {
               Is near-expiry medicine safe and effective?
             </h3>
             <p className="text-slate-600 leading-relaxed">
-              Yes. Up to the last day of the printed expiration month, pharmaceutical manufacturers guarantee 100% active chemical potency and safety. PharmaRelief matches near-expiry items directly with charitable clinics where medicines are consumed within days of arrival.
+              Yes. Up to the last day of the printed expiration month, pharmaceutical manufacturers guarantee 100% active chemical potency and safety. CarePill matches near-expiry items directly with charitable clinics where medicines are consumed within days of arrival.
             </p>
           </div>
 

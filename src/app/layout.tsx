@@ -4,7 +4,7 @@ import { Navbar } from '@/components/Navbar';
 import { Footer } from '@/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'PharmaRelief | Smart Near-Expiry Tablet Donation Network',
+  title: 'CarePill | Smart Near-Expiry Tablet Donation Network',
   description:
     'Donate and receive valid near-expiry tablets and medicines. Reducing pharmaceutical waste, connecting verified donors with NGOs and charitable clinics.',
   keywords: [

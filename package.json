@@ -1,8 +1,8 @@
 {
-  "name": "pharmarelief",
+  "name": "carepill",
   "version": "1.0.0",
   "private": true,
-  "description": "Smart Near-Expiry Tablet & Medicine Donation and Redistribution Network",
+  "description": "CarePill - Smart Near-Expiry Tablet & Medicine Donation Network",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

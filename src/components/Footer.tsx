@@ -14,7 +14,7 @@ export const Footer: React.FC = () => {
                 <Pill className="w-4 h-4 rotate-45 text-white" />
               </div>
               <span className="text-xl font-bold text-white tracking-tight">
-                Pharma<span className="text-emerald-400">Relief</span>
+                Care<span className="text-emerald-400">Pill</span>
               </span>
             </div>
             <p className="text-xs text-slate-400 leading-relaxed">
@@ -107,14 +107,14 @@ export const Footer: React.FC = () => {
             <div className="p-3 bg-slate-800/80 rounded-xl border border-slate-700 space-y-1 text-xs">
               <span className="block text-slate-400 text-[10px] uppercase font-bold">Emergency Helpline</span>
               <span className="block text-emerald-400 font-mono font-bold">+91 1800-CARE-RELIEF</span>
-              <span className="block text-slate-400 text-[11px]">dispatch@pharmarelief.org</span>
+              <span className="block text-slate-400 text-[11px]">dispatch@carepill.org</span>
             </div>
           </div>
         </div>
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
-          <p>© {new Date().getFullYear()} PharmaRelief Network. Created with a mission to eliminate medicine waste.</p>
+          <p>© {new Date().getFullYear()} CarePill Network. Created with a mission to eliminate medicine waste.</p>
           <div className="flex items-center gap-6">
             <Link href="/safety" className="hover:text-slate-400 transition-colors">
               Medical Disclaimer

@@ -1,4 +1,4 @@
-# 💊 PharmaRelief — Smart Near-Expiry Tablet & Medicine Redistribution Network
+# 💊 CarePill — Smart Near-Expiry Tablet & Medicine Redistribution Network
 
 [![Next.js 15](https://img.shields.io/badge/Next.js-15.5-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
@@ -14,7 +14,7 @@
 
 While earlier initiatives like **CareCycle** proved the concept of medicine donation, millions of valid medicines are still discarded simply because they are nearing expiration (1 to 6 months remaining), while charitable dispensaries face severe inventory deficits.
 
-**PharmaRelief** reimagines the paradigm from the ground up:
+**CarePill** reimagines the paradigm from the ground up:
 1. **Urgency-Aware Expiry Engine**: Automatically calculates days-to-expiry and categorizes medicines into *Critical Rescue* (&lt;30 days), *High Priority* (30–60 days), *Moderate* (60–120 days), and *Normal* (&gt;120 days).
 2. **Dedicated Critical Rescue Radar**: Real-time triage center for batches expiring within 45 days, pairing them with nearby free clinics and old-age care homes for expedited same-day dispatch.
 3. **Pharmacist Operations Portal**: Two-sided verification allowing licensed pharmacists to audit batch numbers, foil integrity, and storage condition before clearing tablets for public matching.
@@ -156,8 +156,8 @@ comunityproject/
 
 ### 1. Clone & Install
 ```bash
-git clone https://github.com/sughosh/pharmarelief.git
-cd pharmarelief
+git clone https://github.com/sughosh/carepill.git
+cd carepill
 npm install
 ```
 
@@ -180,11 +180,11 @@ npm run start
 
 - **Healthcare Affordability**: Reallocates unexpired, high-cost medicines (such as Augmentin, Glycomet, Telmisartan, and Atorvastatin) to senior care homes and free dispensaries.
 - **Landfill Diversion**: Prevents toxic pharmaceutical degradation, keeping antimicrobial and hormonal active compounds out of municipal wastewater systems.
-- **Zero Financial Barrier**: Medicine redistribution through PharmaRelief is 100% non-commercial and strictly prohibited from resale.
+- **Zero Financial Barrier**: Medicine redistribution through CarePill is 100% non-commercial and strictly prohibited from resale.
 
 ---
 
 ## 📄 License & Disclaimer
 
 - **License**: Distributed under the [MIT License](LICENSE).
-- **Medical Disclaimer**: PharmaRelief is a logistics and redistribution coordination platform. All donated medicines must be audited by qualified pharmacists and dispensed strictly by authorized medical practitioners in accordance with applicable drug regulations.
+- **Medical Disclaimer**: CarePill is a logistics and redistribution coordination platform. All donated medicines must be audited by qualified pharmacists and dispensed strictly by authorized medical practitioners in accordance with applicable drug regulations.
